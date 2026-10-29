@@ -1,0 +1,15 @@
+ViCST core source distribution
+
+This distribution includes modified files from vLLM v0.17.1.
+Upstream: https://github.com/vllm-project/vllm
+Upstream commit: 95c0f928cdeeaa21c4906e73cee6a156e1b3b995
+
+The upstream Apache License, Version 2.0 is retained in LICENSE, and
+existing source copyright and SPDX notices are preserved. ViCST changes
+add multimodal state transfer, video encoder chunk execution, scheduler
+continuations, image admission policies, and experiment tooling.
+
+SOURCE_MANIFEST.json identifies the included source snapshot and hashes.
+Files whose packaging_adjusted flag is true have additional portability
+or documentation edits for this distribution. The core vllm/ files are
+unchanged from the collected source snapshot.

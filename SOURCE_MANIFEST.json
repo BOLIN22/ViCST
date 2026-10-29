@@ -1,0 +1,321 @@
+{
+  "upstream_repository": "https://github.com/vllm-project/vllm",
+  "upstream_tag": "v0.17.1",
+  "upstream_commit": "95c0f928cdeeaa21c4906e73cee6a156e1b3b995",
+  "source_head": "5b12979556627fd5dfd6c1fdc9ec953c1a13f844",
+  "snapshot_date": "2026-10-29",
+  "files": [
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/ablation_configs.py",
+      "source_sha256": "f3800f6d73512cc505b244264de6b2dc04d44cf789b55086612abe5398cc4669",
+      "packaged_sha256": "153fe52f79a4ae5f155eadbafe2bb8240f03970809b867c1a722d16bf02429c0",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/analyze_e1_encoder_runtime.py",
+      "source_sha256": "039338783b1833ae2a547717139552656e62c78a0a1617cb912a1adb5219361c",
+      "packaged_sha256": "039338783b1833ae2a547717139552656e62c78a0a1617cb912a1adb5219361c",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/analyze_e2_ttft_decomposition.py",
+      "source_sha256": "992cb015208f530999aa00e2494d195b59d2d4281b04205e046506f8896c325c",
+      "packaged_sha256": "1354371a66e54e805103b6ff528ce3b427469fde02eb5dbcfa76a09788490da4",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/analyze_e3_sustained_load.py",
+      "source_sha256": "e3e727ba5351a3def7efd53a2c33a21b0ffe1d008b20cf6d275c246185dbbece",
+      "packaged_sha256": "e3e727ba5351a3def7efd53a2c33a21b0ffe1d008b20cf6d275c246185dbbece",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/analyze_epd_ablation.py",
+      "source_sha256": "a5ecaaf9c065bc6703c1f47b4b24c341f9e7b42e11e136171c36c2561855f6a6",
+      "packaged_sha256": "a5ecaaf9c065bc6703c1f47b4b24c341f9e7b42e11e136171c36c2561855f6a6",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/bench_1vNi_phase_marker_stream.py",
+      "source_sha256": "b4121f6a9ce2d1c9b63b61fb1bd532ab70f485f59452a8daedddcd4de6210610",
+      "packaged_sha256": "bef8f7fd2dcea7eaa8040082db37a30d1318a4736fa068aaecfa38e7718cda09",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/bench_1vNi_random_arrival_stream.py",
+      "source_sha256": "ae56cb023ed07d292b3cd491fe3f2dbe302f89b5819dfc99485593839b24d5d5",
+      "packaged_sha256": "ae56cb023ed07d292b3cd491fe3f2dbe302f89b5819dfc99485593839b24d5d5",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/bench_e1_encoder_runtime.py",
+      "source_sha256": "f8e4003da4359b3326dfe90a73d2eb6c3878bdda6776117384961ec8d32f8437",
+      "packaged_sha256": "1da5fccf0c0fd3a010f88c29669c1aa7993bc548ab8347844c280e62d115c197",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/bench_e3_sustained_mixed.py",
+      "source_sha256": "285e0b0132d16f3fd407a676f98481229ecf6d8070eeb16f2730848b7ddccd30",
+      "packaged_sha256": "285e0b0132d16f3fd407a676f98481229ecf6d8070eeb16f2730848b7ddccd30",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/disagg_1e1pd_no_bench.sh",
+      "source_sha256": "c9ee403aac2d502e08f13f0a92b4ef45421c3c1063a138a3e7de7e4e35e7ef1b",
+      "packaged_sha256": "dda082cd8f31dfd79380f88aca7fa07617871ba7d79bc402d94fbb38fa6ad1b7",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/disagg_epd_proxy.py",
+      "source_sha256": "488f2aaff418cd0924115da9260aa276fb0814b3d43d2226ce71e2582ccb0bf6",
+      "packaged_sha256": "488f2aaff418cd0924115da9260aa276fb0814b3d43d2226ce71e2582ccb0bf6",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/E1_RUNBOOK.md",
+      "source_sha256": "8068e83b962514d5cc6fb6c769a5c22fd41ea1273a11db60505d170b74160bfe",
+      "packaged_sha256": "6ee30669f55bce92f1442af5ea48383d00a99d5cda09d1720c9323bac3491e5a",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/E2_RUNBOOK.md",
+      "source_sha256": "d35d4050e3fc2514efbe7c55e6c8bbd89f0356e25d31c62f84c263bc9d97045a",
+      "packaged_sha256": "ed88f106d717c2ec1b00a6251b626295b665a84f7807f64a652fe38cce8655c0",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/README_ablation.md",
+      "source_sha256": "746753fcf10701b9b4e02122a93d5df5d2181fd4b58dccbe0193c68c52d02086",
+      "packaged_sha256": "a130cb9cb6e8f546c8a0c0b59dee68778badfbbcacad0b67835db26890913637",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/run_e1_encoder_runtime_sweep.sh",
+      "source_sha256": "1318ba94d526ed01114f6a5ba4a01adc53972dcd2cf46dcd79f6df002844d2e3",
+      "packaged_sha256": "e19967955978f27da445e512c4c7e8c0cfb947f375b428a850cb9e6f0817ca42",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/run_e2_ttft_decomposition.py",
+      "source_sha256": "e2aa73bd752863f0252df35d2ce3b922911972cd862e43b3c0118206c5cb1e6a",
+      "packaged_sha256": "c2d6913fe1e28c63854ba1620884860752c6e3b2a850ace9f5195e8a2b0b82e8",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/run_e3_sustained_load.py",
+      "source_sha256": "19280d98b6ab89f56f4bd7ba206849e7e8cd96252a4c92fbd177a2b973bc7aeb",
+      "packaged_sha256": "6a6528985977da81ac76f1766d82defedc4566385dabd8f996c66fb2189ca10c",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/run_epd_ablation.py",
+      "source_sha256": "896d30d80f9ccbb0e3bbc9eb9acd2341824c8651188daffcfd2b7f1224bd6241",
+      "packaged_sha256": "896d30d80f9ccbb0e3bbc9eb9acd2341824c8651188daffcfd2b7f1224bd6241",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/run_epd_trials.py",
+      "source_sha256": "00bb0b0c3cf571e4ca5bf5fd796e83ccbde15b1765f2312441916ee06186ee4c",
+      "packaged_sha256": "00bb0b0c3cf571e4ca5bf5fd796e83ccbde15b1765f2312441916ee06186ee4c",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/sample_gpu_metrics.py",
+      "source_sha256": "9b4a94a4711308907f7aa99179cc979ed872f5155b1b60ed195144a928a6d6a7",
+      "packaged_sha256": "9b4a94a4711308907f7aa99179cc979ed872f5155b1b60ed195144a928a6d6a7",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/test_disagg_epd_proxy_keepalive.py",
+      "source_sha256": "8c11dbe521fc3f8551e3355ce9142f996a9bede3e9d58fc3d9e4201f7003781a",
+      "packaged_sha256": "8c11dbe521fc3f8551e3355ce9142f996a9bede3e9d58fc3d9e4201f7003781a",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/test_publication_paths.py",
+      "source_sha256": null,
+      "packaged_sha256": "6535e8d82ab080c8af5e9925dd71f119ba45ab377cf602badd11f491a05bab72",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/examples/online_serving/disaggregated_encoder/test_sample_gpu_metrics.py",
+      "source_sha256": "e54dc73492bd1634484bb51306a3de7d7eea943bc634e1da799a0b2d6f9fd85a",
+      "packaged_sha256": "e54dc73492bd1634484bb51306a3de7d7eea943bc634e1da799a0b2d6f9fd85a",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/plot_epd_timeline.py",
+      "source_sha256": "c248c94380101b148da513f063ac36186cf65b7a1b47f38925b33e65500a0000",
+      "packaged_sha256": "c248c94380101b148da513f063ac36186cf65b7a1b47f38925b33e65500a0000",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/tests/v1/ec_connector/unit/test_encoder_runtime_trace.py",
+      "source_sha256": "41c205291602bcac4363701992bd17cc39ddfe8420ecd34dc76edc80458074f6",
+      "packaged_sha256": "41c205291602bcac4363701992bd17cc39ddfe8420ecd34dc76edc80458074f6",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/tests/v1/ec_connector/unit/test_epd_ablation.py",
+      "source_sha256": "e458001b18ca2fadc85f396b2b1fb913bea6392fcc0ce9549c97fe2602260518",
+      "packaged_sha256": "ca34e5346647b3b22d5c93f08053dce2864f37c4a3d3093936d120ce4c775dfd",
+      "packaging_adjusted": true
+    },
+    {
+      "path": "overlay/tests/v1/ec_connector/unit/test_epd_trials_orchestrator.py",
+      "source_sha256": "03bc69b282a389483d552a1733f5b9381cfbec65b064c7c01d12580b5060da53",
+      "packaged_sha256": "03bc69b282a389483d552a1733f5b9381cfbec65b064c7c01d12580b5060da53",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/tests/v1/ec_connector/unit/test_prefill_ready_state_transfer.py",
+      "source_sha256": "c45aa838dc39ccbefe1b5035bbb6d7e5f91874685231122b18329fe1231cab98",
+      "packaged_sha256": "c45aa838dc39ccbefe1b5035bbb6d7e5f91874685231122b18329fe1231cab98",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/tests/v1/worker/test_gpu_model_runner_video_chunk_mixed.py",
+      "source_sha256": "946fff58b67945dd8b113b629d0ee1f0abc7f61d8b6013b80e1b33b2860dc765",
+      "packaged_sha256": "946fff58b67945dd8b113b629d0ee1f0abc7f61d8b6013b80e1b33b2860dc765",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/distributed/ec_transfer/ec_connector/example_connector.py",
+      "source_sha256": "1e1352d2a9fa3bfa09c63b3fe0cfdec48368bbf5c4ace2655fc8fa9a9136514b",
+      "packaged_sha256": "1e1352d2a9fa3bfa09c63b3fe0cfdec48368bbf5c4ace2655fc8fa9a9136514b",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/entrypoints/chat_utils.py",
+      "source_sha256": "01a3dc48b61862b5506792099af765935793ce4275c3a681b2fe95ab20773b4b",
+      "packaged_sha256": "01a3dc48b61862b5506792099af765935793ce4275c3a681b2fe95ab20773b4b",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/entrypoints/openai/chat_completion/protocol.py",
+      "source_sha256": "5b83ba21bf23e8032f8229a1de9020ac2cc5b33a7f018b03e0852300ca8c789e",
+      "packaged_sha256": "5b83ba21bf23e8032f8229a1de9020ac2cc5b33a7f018b03e0852300ca8c789e",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/entrypoints/openai/chat_completion/serving.py",
+      "source_sha256": "3baaa7d5ee29ecd345b8898e6ab016290bb8a3b9c7cde12ecc645b27ce329b61",
+      "packaged_sha256": "3baaa7d5ee29ecd345b8898e6ab016290bb8a3b9c7cde12ecc645b27ce329b61",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/envs.py",
+      "source_sha256": "5e6349dd17e15487b412a8bc2e3504778a4db23d49b90706f521b5a6abb88c8e",
+      "packaged_sha256": "5e6349dd17e15487b412a8bc2e3504778a4db23d49b90706f521b5a6abb88c8e",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/model_executor/models/qwen2_5_vl.py",
+      "source_sha256": "75bb50633cd14ba1e38b22b124366a55f92e1b26d5b51f0b89b8089c657b3ca6",
+      "packaged_sha256": "75bb50633cd14ba1e38b22b124366a55f92e1b26d5b51f0b89b8089c657b3ca6",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/multimodal/inputs.py",
+      "source_sha256": "c0b7744b25be091803e9745775a0cb4e7428faec9c940378c18c7825f0449107",
+      "packaged_sha256": "c0b7744b25be091803e9745775a0cb4e7428faec9c940378c18c7825f0449107",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/multimodal/media/connector.py",
+      "source_sha256": "0402a188df99fec5929fbf748f1b64dbd2d73116b5646f7ae14da5db61e805a7",
+      "packaged_sha256": "0402a188df99fec5929fbf748f1b64dbd2d73116b5646f7ae14da5db61e805a7",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/multimodal/media/video.py",
+      "source_sha256": "16f9dae563605404ecd99de2441ea25d3d618f3cfd6e8f4d0c4317a4919cd04a",
+      "packaged_sha256": "16f9dae563605404ecd99de2441ea25d3d618f3cfd6e8f4d0c4317a4919cd04a",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/renderers/base.py",
+      "source_sha256": "433ba0021f7a7e7af40b988441e3d2923689439b38d917b16963276b86b86b75",
+      "packaged_sha256": "433ba0021f7a7e7af40b988441e3d2923689439b38d917b16963276b86b86b75",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/core/sched/output.py",
+      "source_sha256": "885d925d1067eae88c33875e418cc8ccb174494d26a49eb38d75452ea4185a71",
+      "packaged_sha256": "885d925d1067eae88c33875e418cc8ccb174494d26a49eb38d75452ea4185a71",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/core/sched/scheduler.py",
+      "source_sha256": "b8cfb7d14c81fa3277e0341da1ee09af066f710c99470bfad53cf1f7ca35a77d",
+      "packaged_sha256": "b8cfb7d14c81fa3277e0341da1ee09af066f710c99470bfad53cf1f7ca35a77d",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/deep_trace.py",
+      "source_sha256": "85ddbbb99eba7e08175ae45e03fb25dadb73937cccd83c79630f2e9846ea97f1",
+      "packaged_sha256": "85ddbbb99eba7e08175ae45e03fb25dadb73937cccd83c79630f2e9846ea97f1",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/engine/__init__.py",
+      "source_sha256": "fac4c5f798ff11cc9ac2e905721555034735795ff99410ff4f55e5f729a9a114",
+      "packaged_sha256": "fac4c5f798ff11cc9ac2e905721555034735795ff99410ff4f55e5f729a9a114",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/engine/async_llm.py",
+      "source_sha256": "16f54c27deece4c63653376508f5a507c549f0a655587c76b91955989a2b84f2",
+      "packaged_sha256": "16f54c27deece4c63653376508f5a507c549f0a655587c76b91955989a2b84f2",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/engine/input_processor.py",
+      "source_sha256": "c66eb313d29e964066a9c9a6191e5398e01cf664509d3b0a67a6d5c10c05c8c3",
+      "packaged_sha256": "c66eb313d29e964066a9c9a6191e5398e01cf664509d3b0a67a6d5c10c05c8c3",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/outputs.py",
+      "source_sha256": "4a83e8dc9daad6e35669d84e2925442a694cc1a1760ec84e3aad14cc507a8524",
+      "packaged_sha256": "4a83e8dc9daad6e35669d84e2925442a694cc1a1760ec84e3aad14cc507a8524",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/prefill_state.py",
+      "source_sha256": "bf32f44a99dae181bbe86d88891dd3ff02f11270f4977aff64fe5b0092e10aef",
+      "packaged_sha256": "bf32f44a99dae181bbe86d88891dd3ff02f11270f4977aff64fe5b0092e10aef",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/request.py",
+      "source_sha256": "4567c5f73bc2a041f609a7db672c5347d19dd0f63b2e87c5a90f0ebf7e41db00",
+      "packaged_sha256": "4567c5f73bc2a041f609a7db672c5347d19dd0f63b2e87c5a90f0ebf7e41db00",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/worker/ec_connector_model_runner_mixin.py",
+      "source_sha256": "6f2d6b35f3275ad052c9a9a29b5de00a3ae70dc3f45f7e1e9f5214150b18a275",
+      "packaged_sha256": "6f2d6b35f3275ad052c9a9a29b5de00a3ae70dc3f45f7e1e9f5214150b18a275",
+      "packaging_adjusted": false
+    },
+    {
+      "path": "overlay/vllm/v1/worker/gpu_model_runner.py",
+      "source_sha256": "2e205a99d00ec2ab51deeed03f1f62197fd8ecd243e2e9e4da299d076aa050d3",
+      "packaged_sha256": "2e205a99d00ec2ab51deeed03f1f62197fd8ecd243e2e9e4da299d076aa050d3",
+      "packaging_adjusted": false
+    }
+  ],
+  "distribution": "Pinned vLLM source overlay; runtime files preserved byte-for-byte; experiment portability edits, isolated metadata mocks, and one added packaging regression test",
+  "excluded_source_paths": [
+    "overlay/examples/online_serving/disaggregated_encoder/README.md",
+    "overlay/examples/online_serving/disaggregated_encoder/disagg_1e1p1d_example.sh",
+    "overlay/examples/online_serving/disaggregated_encoder/disagg_1e1pd_example.sh",
+    "overlay/examples/online_serving/disaggregated_encoder/run_e4_grouped_stability.py",
+    "overlay/examples/online_serving/disaggregated_encoder/run_e4_unified_vs_epd.py",
+    "overlay/run_hetero_image_admission_1v4i.sh",
+    "overlay/run_main_pressure_sweep_1vNi.sh",
+    "overlay/run_randomized_mixed_540p_1v8i.sh",
+    "overlay/run_resolution_sensitivity_1v4i.sh"
+  ]
+}
